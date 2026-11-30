@@ -74,6 +74,13 @@
 .mivn .faq details{background:#fff;border:2px solid var(--sky);border-radius:16px;margin:0 0 12px;padding:0 20px;box-shadow:0 6px 18px rgba(11,44,95,.08)}
 .mivn .faq summary{cursor:pointer;font-weight:800;color:var(--navy);padding:16px 0;font-size:16px;list-style-position:inside}
 .mivn .faq details p{margin:0 0 16px;font-weight:600;color:var(--ink);font-size:14.5px;line-height:1.5}
+/* Photo gallery */
+.mivn .gal{background:linear-gradient(180deg,#fff,#EAF8FD)}
+.mivn .pgrid{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;max-width:1140px;margin:0 auto}
+.mivn .pcard{flex:1 1 320px;max-width:360px;margin:0;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 28px rgba(11,44,95,.13);text-align:left}
+.mivn .pcard img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.mivn .pcard figcaption{padding:14px 18px 18px;font-weight:700;color:var(--ink);font-size:14.5px;line-height:1.35}
+@media(max-width:640px){.mivn .pcard{max-width:100%}}
 </style>
 <script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/16216c627da8534fd5850e9d0/c4f665663f0e5991f0fff1e37.js");</script>
 </head>
@@ -339,6 +346,17 @@
     <div class="vcard"><div class="vframe"><iframe src="https://drive.google.com/file/d/1HkG7YndbNfTpb9Q_2QrDrk109fGbFkKi/preview" title="Ask an IV Nurse" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div><div class="vcap">Ask an IV Nurse</div></div>
     <div class="vcard"><div class="vframe"><iframe src="https://drive.google.com/file/d/1wXBCngHl2yarfkoCwUm11KmBwknykZui/preview" title="Things That Make Sense" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div><div class="vcap">Things That Make Sense</div></div>
     <div class="vcard"><div class="vframe"><iframe src="https://drive.google.com/file/d/1BRkMVQFpJ1m26IZD2b00azHQAu1t20n0/preview" title="We Took IV Nurse to Sandy Feet" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div><div class="vcap">We Took IV Nurse to Sandy Feet</div></div>
+  </div>
+</div>
+
+<!-- PHOTOS -->
+<div class="sec gal" id="photos">
+  <div class="sec-h"><span class="S">Meet</span><h2 class="H">Your Nurse</h2></div>
+  <p class="sec-p">Real photos from real visits and events across Pinellas County.</p>
+  <div class="pgrid">
+    <figure class="pcard"><img src="images/sandy-feet-hydration-session.jpg" alt="Nurse Edina, RN, preparing an IV drip for a client at a group hydration session in a Clearwater office" loading="lazy" decoding="async" style="object-position:center 35%"><figcaption>Group hydration session at Sandy Feet Vacation Rentals</figcaption></figure>
+    <figure class="pcard"><img src="images/edina-rn-preparing-drip.jpg" alt="Edina, RN, smiling while preparing an IV drip and syringe in a client's living room" loading="lazy" decoding="async" style="object-position:center 30%"><figcaption>Edina, RN, preparing your drip at home</figcaption></figure>
+    <figure class="pcard"><img src="images/edina-rn-wellness-event.jpg" alt="Edina, RN, taking a selfie in front of a My IV Nurse event table with gift bags and branded banner" loading="lazy" decoding="async" style="object-position:65% center"><figcaption>Edina, RN, at a My IV Nurse wellness event</figcaption></figure>
   </div>
 </div>
 
